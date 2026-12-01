@@ -1,0 +1,3381 @@
+{
+ "products": 150,
+ "common_products": 135,
+ "common_items": 1678,
+ "arms": {
+  "gated": {
+   "entries": 10,
+   "runs": {
+    "gated": {
+     "total": {
+      "products": 135,
+      "products_changed": 38,
+      "items": 1678,
+      "ref_base": 1282,
+      "ref_after": 1305,
+      "other": 12,
+      "other_no_entry": 8,
+      "better": 24,
+      "worse": 1,
+      "better_no_entry": 3
+     },
+     "rows": [
+      {
+       "en": "butterfat",
+       "de": "Butterreinfett",
+       "occ": 5,
+       "base_ok": 0,
+       "after_ok": 5,
+       "improved_exact": 5,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "keep"
+      },
+      {
+       "en": "whey product",
+       "de": "Molkenerzeugnis",
+       "occ": 4,
+       "base_ok": 0,
+       "after_ok": 4,
+       "improved_exact": 2,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "keep"
+      },
+      {
+       "en": "milk protein",
+       "de": "Milcheiweiß",
+       "occ": 3,
+       "base_ok": 1,
+       "after_ok": 3,
+       "improved_exact": 2,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "keep"
+      },
+      {
+       "en": "clarified butter",
+       "de": "Butterreinfett",
+       "occ": 3,
+       "base_ok": 0,
+       "after_ok": 3,
+       "improved_exact": 3,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "keep"
+      },
+      {
+       "en": "carrot",
+       "de": "Karotte",
+       "occ": 1,
+       "base_ok": 0,
+       "after_ok": 1,
+       "improved_exact": 1,
+       "worsened_exact": 0,
+       "occ_inside": 11,
+       "improved_inside": 7,
+       "worsened_inside": 1,
+       "decision": "human review"
+      },
+      {
+       "en": "concentrated lemon juice",
+       "de": "Zitronensaftkonzentrat",
+       "occ": 1,
+       "base_ok": 1,
+       "after_ok": 1,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "ammonium bicarbonate",
+       "de": "Ammoniumhydrogencarbonat",
+       "occ": 1,
+       "base_ok": 0,
+       "after_ok": 1,
+       "improved_exact": 1,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "keep"
+      },
+      {
+       "en": "concentrated butter",
+       "de": "Butterreinfett",
+       "occ": 0,
+       "base_ok": 0,
+       "after_ok": 0,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no data"
+      },
+      {
+       "en": "flavorings",
+       "de": "Aromen",
+       "occ": 0,
+       "base_ok": 0,
+       "after_ok": 0,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no data"
+      },
+      {
+       "en": "whey products",
+       "de": "Molkenerzeugnis",
+       "occ": 0,
+       "base_ok": 0,
+       "after_ok": 0,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no data"
+      }
+     ],
+     "decisions": {
+      "keep": 5,
+      "human review": 1,
+      "no effect": 1,
+      "no data": 3
+     },
+     "worse_examples": [
+      {
+       "en": "carrots",
+       "base": "möhren",
+       "after": "karotten",
+       "ref": "möhren",
+       "entries": [
+        "carrot"
+       ]
+      }
+     ]
+    },
+    "gated2": {
+     "total": {
+      "products": 135,
+      "products_changed": 38,
+      "items": 1678,
+      "ref_base": 1282,
+      "ref_after": 1299,
+      "worse": 7,
+      "worse_no_entry": 6,
+      "other": 8,
+      "other_no_entry": 4,
+      "better": 24,
+      "better_no_entry": 3
+     },
+     "rows": [
+      {
+       "en": "butterfat",
+       "de": "Butterreinfett",
+       "occ": 5,
+       "base_ok": 0,
+       "after_ok": 5,
+       "improved_exact": 5,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "keep"
+      },
+      {
+       "en": "whey product",
+       "de": "Molkenerzeugnis",
+       "occ": 4,
+       "base_ok": 0,
+       "after_ok": 4,
+       "improved_exact": 2,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "keep"
+      },
+      {
+       "en": "milk protein",
+       "de": "Milcheiweiß",
+       "occ": 3,
+       "base_ok": 1,
+       "after_ok": 3,
+       "improved_exact": 2,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "keep"
+      },
+      {
+       "en": "clarified butter",
+       "de": "Butterreinfett",
+       "occ": 3,
+       "base_ok": 0,
+       "after_ok": 3,
+       "improved_exact": 3,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "keep"
+      },
+      {
+       "en": "carrot",
+       "de": "Karotte",
+       "occ": 1,
+       "base_ok": 0,
+       "after_ok": 1,
+       "improved_exact": 1,
+       "worsened_exact": 0,
+       "occ_inside": 11,
+       "improved_inside": 7,
+       "worsened_inside": 1,
+       "decision": "human review"
+      },
+      {
+       "en": "concentrated lemon juice",
+       "de": "Zitronensaftkonzentrat",
+       "occ": 1,
+       "base_ok": 1,
+       "after_ok": 1,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "ammonium bicarbonate",
+       "de": "Ammoniumhydrogencarbonat",
+       "occ": 1,
+       "base_ok": 0,
+       "after_ok": 1,
+       "improved_exact": 1,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "keep"
+      },
+      {
+       "en": "concentrated butter",
+       "de": "Butterreinfett",
+       "occ": 0,
+       "base_ok": 0,
+       "after_ok": 0,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no data"
+      },
+      {
+       "en": "flavorings",
+       "de": "Aromen",
+       "occ": 0,
+       "base_ok": 0,
+       "after_ok": 0,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no data"
+      },
+      {
+       "en": "whey products",
+       "de": "Molkenerzeugnis",
+       "occ": 0,
+       "base_ok": 0,
+       "after_ok": 0,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no data"
+      }
+     ],
+     "decisions": {
+      "keep": 5,
+      "human review": 1,
+      "no effect": 1,
+      "no data": 3
+     },
+     "worse_examples": [
+      {
+       "en": "brandy vinegar",
+       "base": "branntweinessig",
+       "after": "brandyessig",
+       "ref": "branntweinessig",
+       "entries": []
+      },
+      {
+       "en": "breadcrumbs",
+       "base": "paniermehl",
+       "after": "semmelbrösel",
+       "ref": "paniermehl",
+       "entries": []
+      },
+      {
+       "en": "šahne",
+       "base": "sahne",
+       "after": "šahne",
+       "ref": "sahne",
+       "entries": []
+      },
+      {
+       "en": "potassium iodide",
+       "base": "kaliumjodid",
+       "after": "kaliumiodid",
+       "ref": "kaliumjodid",
+       "entries": []
+      },
+      {
+       "en": "carrots",
+       "base": "möhren",
+       "after": "karotten",
+       "ref": "möhren",
+       "entries": [
+        "carrot"
+       ]
+      },
+      {
+       "en": "cooking salt",
+       "base": "speisesalz",
+       "after": "kochsalz",
+       "ref": "speisesalz",
+       "entries": []
+      },
+      {
+       "en": "skimmed milk",
+       "base": "magermilch",
+       "after": "magermilchpulver",
+       "ref": "magermilch",
+       "entries": []
+      }
+     ]
+    },
+    "base2": {
+     "total": {
+      "products": 135,
+      "products_changed": 8,
+      "items": 1678,
+      "ref_base": 1282,
+      "ref_after": 1279,
+      "worse": 4,
+      "worse_no_entry": 3,
+      "other": 3,
+      "other_no_entry": 3,
+      "better": 1,
+      "better_no_entry": 1
+     },
+     "rows": [
+      {
+       "en": "butterfat",
+       "de": "Butterreinfett",
+       "occ": 5,
+       "base_ok": 0,
+       "after_ok": 0,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "whey product",
+       "de": "Molkenerzeugnis",
+       "occ": 4,
+       "base_ok": 0,
+       "after_ok": 0,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "milk protein",
+       "de": "Milcheiweiß",
+       "occ": 3,
+       "base_ok": 1,
+       "after_ok": 0,
+       "improved_exact": 0,
+       "worsened_exact": 1,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "remove"
+      },
+      {
+       "en": "clarified butter",
+       "de": "Butterreinfett",
+       "occ": 3,
+       "base_ok": 0,
+       "after_ok": 0,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "carrot",
+       "de": "Karotte",
+       "occ": 1,
+       "base_ok": 0,
+       "after_ok": 0,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 11,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "concentrated lemon juice",
+       "de": "Zitronensaftkonzentrat",
+       "occ": 1,
+       "base_ok": 1,
+       "after_ok": 1,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "ammonium bicarbonate",
+       "de": "Ammoniumhydrogencarbonat",
+       "occ": 1,
+       "base_ok": 0,
+       "after_ok": 0,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "concentrated butter",
+       "de": "Butterreinfett",
+       "occ": 0,
+       "base_ok": 0,
+       "after_ok": 0,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no data"
+      },
+      {
+       "en": "flavorings",
+       "de": "Aromen",
+       "occ": 0,
+       "base_ok": 0,
+       "after_ok": 0,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no data"
+      },
+      {
+       "en": "whey products",
+       "de": "Molkenerzeugnis",
+       "occ": 0,
+       "base_ok": 0,
+       "after_ok": 0,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no data"
+      }
+     ],
+     "decisions": {
+      "no effect": 6,
+      "remove": 1,
+      "no data": 3
+     },
+     "worse_examples": [
+      {
+       "en": "brandy vinegar",
+       "base": "branntweinessig",
+       "after": "brandyessig",
+       "ref": "branntweinessig",
+       "entries": []
+      },
+      {
+       "en": "milk protein",
+       "base": "milcheiweiss",
+       "after": "milchprotein",
+       "ref": "milcheiweiss",
+       "entries": [
+        "milk protein"
+       ]
+      },
+      {
+       "en": "cooking salt",
+       "base": "speisesalz",
+       "after": "kochsalz",
+       "ref": "speisesalz",
+       "entries": []
+      },
+      {
+       "en": "skimmed milk",
+       "base": "magermilch",
+       "after": "magermilchpulver",
+       "ref": "magermilch",
+       "entries": []
+      }
+     ]
+    },
+    "base3": {
+     "total": {
+      "products": 135,
+      "products_changed": 7,
+      "items": 1678,
+      "ref_base": 1282,
+      "ref_after": 1282,
+      "other": 5,
+      "other_no_entry": 5,
+      "worse": 2,
+      "worse_no_entry": 2,
+      "better": 2,
+      "better_no_entry": 2
+     },
+     "rows": [
+      {
+       "en": "butterfat",
+       "de": "Butterreinfett",
+       "occ": 5,
+       "base_ok": 0,
+       "after_ok": 0,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "whey product",
+       "de": "Molkenerzeugnis",
+       "occ": 4,
+       "base_ok": 0,
+       "after_ok": 0,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "milk protein",
+       "de": "Milcheiweiß",
+       "occ": 3,
+       "base_ok": 1,
+       "after_ok": 1,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "clarified butter",
+       "de": "Butterreinfett",
+       "occ": 3,
+       "base_ok": 0,
+       "after_ok": 0,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "carrot",
+       "de": "Karotte",
+       "occ": 1,
+       "base_ok": 0,
+       "after_ok": 0,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 11,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "concentrated lemon juice",
+       "de": "Zitronensaftkonzentrat",
+       "occ": 1,
+       "base_ok": 1,
+       "after_ok": 1,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "ammonium bicarbonate",
+       "de": "Ammoniumhydrogencarbonat",
+       "occ": 1,
+       "base_ok": 0,
+       "after_ok": 0,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "concentrated butter",
+       "de": "Butterreinfett",
+       "occ": 0,
+       "base_ok": 0,
+       "after_ok": 0,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no data"
+      },
+      {
+       "en": "flavorings",
+       "de": "Aromen",
+       "occ": 0,
+       "base_ok": 0,
+       "after_ok": 0,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no data"
+      },
+      {
+       "en": "whey products",
+       "de": "Molkenerzeugnis",
+       "occ": 0,
+       "base_ok": 0,
+       "after_ok": 0,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no data"
+      }
+     ],
+     "decisions": {
+      "no effect": 7,
+      "no data": 3
+     },
+     "worse_examples": [
+      {
+       "en": "šahne",
+       "base": "sahne",
+       "after": "šahne",
+       "ref": "sahne",
+       "entries": []
+      },
+      {
+       "en": "potassium iodide",
+       "base": "kaliumjodid",
+       "after": "kaliumiodid",
+       "ref": "kaliumjodid",
+       "entries": []
+      }
+     ]
+    }
+   }
+  },
+  "freq": {
+   "entries": 40,
+   "runs": {
+    "freq": {
+     "total": {
+      "products": 135,
+      "products_changed": 68,
+      "items": 1678,
+      "ref_base": 1282,
+      "ref_after": 1270,
+      "other": 16,
+      "worse": 22,
+      "worse_no_entry": 5,
+      "other_no_entry": 4,
+      "better": 10,
+      "better_no_entry": 5
+     },
+     "rows": [
+      {
+       "en": "sugar",
+       "de": "Zucker",
+       "occ": 98,
+       "base_ok": 98,
+       "after_ok": 98,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 26,
+       "improved_inside": 0,
+       "worsened_inside": 3,
+       "decision": "remove"
+      },
+      {
+       "en": "salt",
+       "de": "Salz",
+       "occ": 66,
+       "base_ok": 66,
+       "after_ok": 66,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 33,
+       "improved_inside": 0,
+       "worsened_inside": 1,
+       "decision": "remove"
+      },
+      {
+       "en": "water",
+       "de": "Wasser",
+       "occ": 62,
+       "base_ok": 62,
+       "after_ok": 62,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 4,
+       "improved_inside": 1,
+       "worsened_inside": 0,
+       "decision": "keep"
+      },
+      {
+       "en": "wheat flour",
+       "de": "Weizenmehl",
+       "occ": 30,
+       "base_ok": 27,
+       "after_ok": 28,
+       "improved_exact": 1,
+       "worsened_exact": 0,
+       "occ_inside": 3,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "keep"
+      },
+      {
+       "en": "emulsifier",
+       "de": "Emulgator",
+       "occ": 26,
+       "base_ok": 26,
+       "after_ok": 26,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "cocoa butter",
+       "de": "Kakaobutter",
+       "occ": 23,
+       "base_ok": 23,
+       "after_ok": 23,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "rapeseed oil",
+       "de": "Rapsöl",
+       "occ": 21,
+       "base_ok": 21,
+       "after_ok": 21,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "spices",
+       "de": "Gewürze",
+       "occ": 19,
+       "base_ok": 19,
+       "after_ok": 19,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "cocoa mass",
+       "de": "Kakaomasse",
+       "occ": 18,
+       "base_ok": 18,
+       "after_ok": 18,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "sunflower oil",
+       "de": "Sonnenblumenöl",
+       "occ": 15,
+       "base_ok": 15,
+       "after_ok": 15,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 2,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "whole milk powder",
+       "de": "Vollmilchpulver",
+       "occ": 15,
+       "base_ok": 15,
+       "after_ok": 15,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "lecithins",
+       "de": "Lecithine",
+       "occ": 15,
+       "base_ok": 15,
+       "after_ok": 15,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 5,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "sea salt",
+       "de": "Meersalz",
+       "occ": 15,
+       "base_ok": 15,
+       "after_ok": 15,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "modified starch",
+       "de": "modifizierte Stärke",
+       "occ": 14,
+       "base_ok": 14,
+       "after_ok": 14,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 1,
+       "worsened_inside": 0,
+       "decision": "keep"
+      },
+      {
+       "en": "table salt",
+       "de": "Speisesalz",
+       "occ": 13,
+       "base_ok": 13,
+       "after_ok": 13,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "onions",
+       "de": "Zwiebeln",
+       "occ": 13,
+       "base_ok": 13,
+       "after_ok": 13,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 4,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "glucose syrup",
+       "de": "Glukosesirup",
+       "occ": 12,
+       "base_ok": 12,
+       "after_ok": 12,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "milk",
+       "de": "Milch",
+       "occ": 12,
+       "base_ok": 12,
+       "after_ok": 12,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 58,
+       "improved_inside": 0,
+       "worsened_inside": 1,
+       "decision": "remove"
+      },
+      {
+       "en": "yeast",
+       "de": "Hefe",
+       "occ": 12,
+       "base_ok": 12,
+       "after_ok": 12,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 9,
+       "improved_inside": 0,
+       "worsened_inside": 3,
+       "decision": "remove"
+      },
+      {
+       "en": "garlic",
+       "de": "Knoblauch",
+       "occ": 12,
+       "base_ok": 12,
+       "after_ok": 12,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 12,
+       "improved_inside": 0,
+       "worsened_inside": 2,
+       "decision": "remove"
+      },
+      {
+       "en": "acidifier",
+       "de": "Säuerungsmittel",
+       "occ": 11,
+       "base_ok": 11,
+       "after_ok": 11,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 6,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "skimmed milk powder",
+       "de": "Magermilchpulver",
+       "occ": 11,
+       "base_ok": 11,
+       "after_ok": 11,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "starch",
+       "de": "Stärke",
+       "occ": 11,
+       "base_ok": 11,
+       "after_ok": 11,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 36,
+       "improved_inside": 1,
+       "worsened_inside": 3,
+       "decision": "remove"
+      },
+      {
+       "en": "natural flavor",
+       "de": "natürliches Aroma",
+       "occ": 9,
+       "base_ok": 9,
+       "after_ok": 9,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "thickener",
+       "de": "Verdickungsmittel",
+       "occ": 8,
+       "base_ok": 8,
+       "after_ok": 8,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 3,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "flavouring",
+       "de": "Aroma",
+       "occ": 8,
+       "base_ok": 4,
+       "after_ok": 3,
+       "improved_exact": 0,
+       "worsened_exact": 1,
+       "occ_inside": 17,
+       "improved_inside": 2,
+       "worsened_inside": 2,
+       "decision": "remove"
+      },
+      {
+       "en": "glucose-fructose syrup",
+       "de": "Glukose-Fruktose-Sirup",
+       "occ": 7,
+       "base_ok": 7,
+       "after_ok": 7,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "acidity regulator",
+       "de": "Säureregulator",
+       "occ": 7,
+       "base_ok": 7,
+       "after_ok": 7,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 3,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "guar gum",
+       "de": "Guarkernmehl",
+       "occ": 7,
+       "base_ok": 7,
+       "after_ok": 7,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "soy",
+       "de": "Soja",
+       "occ": 6,
+       "base_ok": 6,
+       "after_ok": 6,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 8,
+       "improved_inside": 0,
+       "worsened_inside": 1,
+       "decision": "remove"
+      },
+      {
+       "en": "natural flavouring",
+       "de": "natürliches Aroma",
+       "occ": 6,
+       "base_ok": 4,
+       "after_ok": 6,
+       "improved_exact": 1,
+       "worsened_exact": 0,
+       "occ_inside": 2,
+       "improved_inside": 0,
+       "worsened_inside": 1,
+       "decision": "human review"
+      },
+      {
+       "en": "palm oil",
+       "de": "Palmöl",
+       "occ": 5,
+       "base_ok": 5,
+       "after_ok": 5,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "antioxidant",
+       "de": "Antioxidationsmittel",
+       "occ": 3,
+       "base_ok": 3,
+       "after_ok": 3,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 2,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "ascorbic acid",
+       "de": "Ascorbinsäure",
+       "occ": 3,
+       "base_ok": 3,
+       "after_ok": 3,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "hazelnuts",
+       "de": "Haselnüsse",
+       "occ": 3,
+       "base_ok": 3,
+       "after_ok": 3,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "raising agents",
+       "de": "Backtriebmittel",
+       "occ": 3,
+       "base_ok": 3,
+       "after_ok": 3,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "gelling agent",
+       "de": "Geliermittel",
+       "occ": 3,
+       "base_ok": 3,
+       "after_ok": 3,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 2,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "cooking salt",
+       "de": "Kochsalz",
+       "occ": 2,
+       "base_ok": 1,
+       "after_ok": 2,
+       "improved_exact": 0,
+       "worsened_exact": 1,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "remove"
+      },
+      {
+       "en": "flavourings",
+       "de": "Aromen",
+       "occ": 1,
+       "base_ok": 1,
+       "after_ok": 1,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "emulsifier lecithins",
+       "de": "Emulgator Lecithine",
+       "occ": 0,
+       "base_ok": 0,
+       "after_ok": 0,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no data"
+      }
+     ],
+     "decisions": {
+      "remove": 9,
+      "keep": 3,
+      "no effect": 26,
+      "human review": 1,
+      "no data": 1
+     },
+     "worse_examples": [
+      {
+       "en": "rapeseed lecithin",
+       "base": "rapslecithin",
+       "after": "raps-lecithine",
+       "ref": "rapslecithin",
+       "entries": []
+      },
+      {
+       "en": "baker s yeast",
+       "base": "backhefe",
+       "after": "hefe",
+       "ref": "backhefe",
+       "entries": [
+        "yeast"
+       ]
+      },
+      {
+       "en": "natural vanilla flavouring",
+       "base": "natürliches vanillearoma",
+       "after": "natürliches vanille-aroma",
+       "ref": "natürliches vanillearoma",
+       "entries": [
+        "flavouring"
+       ]
+      },
+      {
+       "en": "rapeseed lecithin",
+       "base": "rapslecithin",
+       "after": "raps-lecithine",
+       "ref": "rapslecithin",
+       "entries": []
+      },
+      {
+       "en": "soy beans",
+       "base": "sojabohnen",
+       "after": "soja",
+       "ref": "sojabohnen",
+       "entries": [
+        "soy"
+       ]
+      },
+      {
+       "en": "wild garlic",
+       "base": "bärlauch",
+       "after": "knoblauch",
+       "ref": "bärlauch",
+       "entries": [
+        "garlic"
+       ]
+      },
+      {
+       "en": "šahne",
+       "base": "sahne",
+       "after": "šahne",
+       "ref": "sahne",
+       "entries": []
+      },
+      {
+       "en": "nutritional yeast powder",
+       "base": "nährhefepulver",
+       "after": "hefe-pulver",
+       "ref": "nährhefepulver",
+       "entries": [
+        "yeast"
+       ]
+      },
+      {
+       "en": "hazelnut mass",
+       "base": "haselnussmasse",
+       "after": "haselnüsse",
+       "ref": "haselnussmasse",
+       "entries": []
+      },
+      {
+       "en": "potassium iodide",
+       "base": "kaliumjodid",
+       "after": "kaliumiodid",
+       "ref": "kaliumjodid",
+       "entries": []
+      },
+      {
+       "en": "flavouring",
+       "base": "aroma",
+       "after": "aromen",
+       "ref": "aroma",
+       "entries": [
+        "flavouring"
+       ]
+      },
+      {
+       "en": "cooking salt",
+       "base": "speisesalz",
+       "after": "kochsalz",
+       "ref": "speisesalz",
+       "entries": [
+        "salt",
+        "cooking salt"
+       ]
+      },
+      {
+       "en": "corn starch",
+       "base": "maisstärke",
+       "after": "stärke",
+       "ref": "maisstärke",
+       "entries": [
+        "starch"
+       ]
+      },
+      {
+       "en": "corn starch",
+       "base": "maisstärke",
+       "after": "stärke",
+       "ref": "maisstärke",
+       "entries": [
+        "starch"
+       ]
+      },
+      {
+       "en": "modified corn starch",
+       "base": "modifizierte maisstärke",
+       "after": "modifizierte stärke",
+       "ref": "modifizierte maisstärke",
+       "entries": [
+        "starch"
+       ]
+      },
+      {
+       "en": "natural flavouring of vanilla",
+       "base": "natürliches vanillearoma",
+       "after": "natürliches aroma von vanille",
+       "ref": "natürliches vanillearoma",
+       "entries": [
+        "flavouring",
+        "natural flavouring"
+       ]
+      },
+      {
+       "en": "cane sugar",
+       "base": "rohrzucker",
+       "after": "zucker",
+       "ref": "rohrzucker",
+       "entries": [
+        "sugar"
+       ]
+      },
+      {
+       "en": "baker s yeast",
+       "base": "backhefe",
+       "after": "hefe",
+       "ref": "backhefe",
+       "entries": [
+        "yeast"
+       ]
+      },
+      {
+       "en": "skimmed milk",
+       "base": "magermilch",
+       "after": "magermilchpulver",
+       "ref": "magermilch",
+       "entries": [
+        "milk"
+       ]
+      },
+      {
+       "en": "natural garlic aroma",
+       "base": "natürliches knoblaucharoma",
+       "after": "natürliches aroma vom knoblauch",
+       "ref": "natürliches knoblaucharoma",
+       "entries": [
+        "garlic"
+       ]
+      },
+      {
+       "en": "sugar beet syrup",
+       "base": "rübensirup",
+       "after": "zucker",
+       "ref": "rübensirup",
+       "entries": [
+        "sugar"
+       ]
+      },
+      {
+       "en": "cane sugar",
+       "base": "rohrzucker",
+       "after": "zucker",
+       "ref": "rohrzucker",
+       "entries": [
+        "sugar"
+       ]
+      }
+     ]
+    },
+    "freq2": {
+     "total": {
+      "products": 135,
+      "products_changed": 66,
+      "items": 1678,
+      "ref_base": 1282,
+      "ref_after": 1266,
+      "other": 16,
+      "worse": 26,
+      "worse_no_entry": 5,
+      "other_no_entry": 5,
+      "better": 10,
+      "better_no_entry": 3
+     },
+     "rows": [
+      {
+       "en": "sugar",
+       "de": "Zucker",
+       "occ": 98,
+       "base_ok": 98,
+       "after_ok": 98,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 26,
+       "improved_inside": 1,
+       "worsened_inside": 3,
+       "decision": "remove"
+      },
+      {
+       "en": "salt",
+       "de": "Salz",
+       "occ": 66,
+       "base_ok": 66,
+       "after_ok": 66,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 33,
+       "improved_inside": 0,
+       "worsened_inside": 1,
+       "decision": "remove"
+      },
+      {
+       "en": "water",
+       "de": "Wasser",
+       "occ": 62,
+       "base_ok": 62,
+       "after_ok": 62,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 4,
+       "improved_inside": 2,
+       "worsened_inside": 0,
+       "decision": "keep"
+      },
+      {
+       "en": "wheat flour",
+       "de": "Weizenmehl",
+       "occ": 30,
+       "base_ok": 27,
+       "after_ok": 28,
+       "improved_exact": 1,
+       "worsened_exact": 0,
+       "occ_inside": 3,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "keep"
+      },
+      {
+       "en": "emulsifier",
+       "de": "Emulgator",
+       "occ": 26,
+       "base_ok": 26,
+       "after_ok": 26,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "cocoa butter",
+       "de": "Kakaobutter",
+       "occ": 23,
+       "base_ok": 23,
+       "after_ok": 23,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "rapeseed oil",
+       "de": "Rapsöl",
+       "occ": 21,
+       "base_ok": 21,
+       "after_ok": 21,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "spices",
+       "de": "Gewürze",
+       "occ": 19,
+       "base_ok": 19,
+       "after_ok": 19,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "cocoa mass",
+       "de": "Kakaomasse",
+       "occ": 18,
+       "base_ok": 18,
+       "after_ok": 18,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "sunflower oil",
+       "de": "Sonnenblumenöl",
+       "occ": 15,
+       "base_ok": 15,
+       "after_ok": 15,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 2,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "whole milk powder",
+       "de": "Vollmilchpulver",
+       "occ": 15,
+       "base_ok": 15,
+       "after_ok": 15,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "lecithins",
+       "de": "Lecithine",
+       "occ": 15,
+       "base_ok": 15,
+       "after_ok": 15,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 5,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "sea salt",
+       "de": "Meersalz",
+       "occ": 15,
+       "base_ok": 15,
+       "after_ok": 15,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "modified starch",
+       "de": "modifizierte Stärke",
+       "occ": 14,
+       "base_ok": 14,
+       "after_ok": 14,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 1,
+       "worsened_inside": 0,
+       "decision": "keep"
+      },
+      {
+       "en": "table salt",
+       "de": "Speisesalz",
+       "occ": 13,
+       "base_ok": 13,
+       "after_ok": 13,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "onions",
+       "de": "Zwiebeln",
+       "occ": 13,
+       "base_ok": 13,
+       "after_ok": 13,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 4,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "glucose syrup",
+       "de": "Glukosesirup",
+       "occ": 12,
+       "base_ok": 12,
+       "after_ok": 12,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "milk",
+       "de": "Milch",
+       "occ": 12,
+       "base_ok": 12,
+       "after_ok": 12,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 58,
+       "improved_inside": 0,
+       "worsened_inside": 2,
+       "decision": "remove"
+      },
+      {
+       "en": "yeast",
+       "de": "Hefe",
+       "occ": 12,
+       "base_ok": 12,
+       "after_ok": 12,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 9,
+       "improved_inside": 0,
+       "worsened_inside": 4,
+       "decision": "remove"
+      },
+      {
+       "en": "garlic",
+       "de": "Knoblauch",
+       "occ": 12,
+       "base_ok": 12,
+       "after_ok": 12,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 12,
+       "improved_inside": 0,
+       "worsened_inside": 2,
+       "decision": "remove"
+      },
+      {
+       "en": "acidifier",
+       "de": "Säuerungsmittel",
+       "occ": 11,
+       "base_ok": 11,
+       "after_ok": 11,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 6,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "skimmed milk powder",
+       "de": "Magermilchpulver",
+       "occ": 11,
+       "base_ok": 11,
+       "after_ok": 11,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "starch",
+       "de": "Stärke",
+       "occ": 11,
+       "base_ok": 11,
+       "after_ok": 11,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 36,
+       "improved_inside": 1,
+       "worsened_inside": 3,
+       "decision": "remove"
+      },
+      {
+       "en": "natural flavor",
+       "de": "natürliches Aroma",
+       "occ": 9,
+       "base_ok": 9,
+       "after_ok": 9,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "thickener",
+       "de": "Verdickungsmittel",
+       "occ": 8,
+       "base_ok": 8,
+       "after_ok": 8,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 3,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "flavouring",
+       "de": "Aroma",
+       "occ": 8,
+       "base_ok": 4,
+       "after_ok": 3,
+       "improved_exact": 0,
+       "worsened_exact": 1,
+       "occ_inside": 17,
+       "improved_inside": 2,
+       "worsened_inside": 4,
+       "decision": "remove"
+      },
+      {
+       "en": "glucose-fructose syrup",
+       "de": "Glukose-Fruktose-Sirup",
+       "occ": 7,
+       "base_ok": 7,
+       "after_ok": 7,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "acidity regulator",
+       "de": "Säureregulator",
+       "occ": 7,
+       "base_ok": 7,
+       "after_ok": 7,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 3,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "guar gum",
+       "de": "Guarkernmehl",
+       "occ": 7,
+       "base_ok": 7,
+       "after_ok": 7,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "soy",
+       "de": "Soja",
+       "occ": 6,
+       "base_ok": 6,
+       "after_ok": 6,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 8,
+       "improved_inside": 0,
+       "worsened_inside": 1,
+       "decision": "remove"
+      },
+      {
+       "en": "natural flavouring",
+       "de": "natürliches Aroma",
+       "occ": 6,
+       "base_ok": 4,
+       "after_ok": 6,
+       "improved_exact": 1,
+       "worsened_exact": 0,
+       "occ_inside": 2,
+       "improved_inside": 0,
+       "worsened_inside": 1,
+       "decision": "human review"
+      },
+      {
+       "en": "palm oil",
+       "de": "Palmöl",
+       "occ": 5,
+       "base_ok": 5,
+       "after_ok": 5,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "antioxidant",
+       "de": "Antioxidationsmittel",
+       "occ": 3,
+       "base_ok": 3,
+       "after_ok": 3,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 2,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "ascorbic acid",
+       "de": "Ascorbinsäure",
+       "occ": 3,
+       "base_ok": 3,
+       "after_ok": 3,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "hazelnuts",
+       "de": "Haselnüsse",
+       "occ": 3,
+       "base_ok": 3,
+       "after_ok": 3,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "raising agents",
+       "de": "Backtriebmittel",
+       "occ": 3,
+       "base_ok": 3,
+       "after_ok": 3,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "gelling agent",
+       "de": "Geliermittel",
+       "occ": 3,
+       "base_ok": 3,
+       "after_ok": 3,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 2,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "cooking salt",
+       "de": "Kochsalz",
+       "occ": 2,
+       "base_ok": 1,
+       "after_ok": 2,
+       "improved_exact": 0,
+       "worsened_exact": 1,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "remove"
+      },
+      {
+       "en": "flavourings",
+       "de": "Aromen",
+       "occ": 1,
+       "base_ok": 1,
+       "after_ok": 1,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "emulsifier lecithins",
+       "de": "Emulgator Lecithine",
+       "occ": 0,
+       "base_ok": 0,
+       "after_ok": 0,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no data"
+      }
+     ],
+     "decisions": {
+      "remove": 9,
+      "keep": 3,
+      "no effect": 26,
+      "human review": 1,
+      "no data": 1
+     },
+     "worse_examples": [
+      {
+       "en": "rapeseed lecithin",
+       "base": "rapslecithin",
+       "after": "raps-lecithine",
+       "ref": "rapslecithin",
+       "entries": []
+      },
+      {
+       "en": "baker s yeast",
+       "base": "backhefe",
+       "after": "hefe",
+       "ref": "backhefe",
+       "entries": [
+        "yeast"
+       ]
+      },
+      {
+       "en": "baker s yeast",
+       "base": "backhefe",
+       "after": "hefe",
+       "ref": "backhefe",
+       "entries": [
+        "yeast"
+       ]
+      },
+      {
+       "en": "natural vanilla flavouring",
+       "base": "natürliches vanillearoma",
+       "after": "natürliches vanille-aroma",
+       "ref": "natürliches vanillearoma",
+       "entries": [
+        "flavouring"
+       ]
+      },
+      {
+       "en": "rapeseed lecithin",
+       "base": "rapslecithin",
+       "after": "raps-lecithine",
+       "ref": "rapslecithin",
+       "entries": []
+      },
+      {
+       "en": "soy beans",
+       "base": "sojabohnen",
+       "after": "soja",
+       "ref": "sojabohnen",
+       "entries": [
+        "soy"
+       ]
+      },
+      {
+       "en": "wild garlic",
+       "base": "bärlauch",
+       "after": "knoblauch",
+       "ref": "bärlauch",
+       "entries": [
+        "garlic"
+       ]
+      },
+      {
+       "en": "šahne",
+       "base": "sahne",
+       "after": "šahne",
+       "ref": "sahne",
+       "entries": []
+      },
+      {
+       "en": "nutritional yeast powder",
+       "base": "nährhefepulver",
+       "after": "hefe-pulver",
+       "ref": "nährhefepulver",
+       "entries": [
+        "yeast"
+       ]
+      },
+      {
+       "en": "hazelnut mass",
+       "base": "haselnussmasse",
+       "after": "haselnüsse",
+       "ref": "haselnussmasse",
+       "entries": []
+      },
+      {
+       "en": "contains milk",
+       "base": "enthält milch",
+       "after": "enthalten milch",
+       "ref": "enthält milch",
+       "entries": [
+        "milk"
+       ]
+      },
+      {
+       "en": "potassium iodide",
+       "base": "kaliumjodid",
+       "after": "kaliumiodid",
+       "ref": "kaliumjodid",
+       "entries": []
+      },
+      {
+       "en": "flavouring",
+       "base": "aroma",
+       "after": "aromen",
+       "ref": "aroma",
+       "entries": [
+        "flavouring"
+       ]
+      },
+      {
+       "en": "cooking salt",
+       "base": "speisesalz",
+       "after": "kochsalz",
+       "ref": "speisesalz",
+       "entries": [
+        "salt",
+        "cooking salt"
+       ]
+      },
+      {
+       "en": "corn starch",
+       "base": "maisstärke",
+       "after": "stärke",
+       "ref": "maisstärke",
+       "entries": [
+        "starch"
+       ]
+      },
+      {
+       "en": "corn starch",
+       "base": "maisstärke",
+       "after": "stärke",
+       "ref": "maisstärke",
+       "entries": [
+        "starch"
+       ]
+      },
+      {
+       "en": "modified corn starch",
+       "base": "modifizierte maisstärke",
+       "after": "modifizierte stärke",
+       "ref": "modifizierte maisstärke",
+       "entries": [
+        "starch"
+       ]
+      },
+      {
+       "en": "natural flavouring of vanilla",
+       "base": "natürliches vanillearoma",
+       "after": "natürliches vanille-aroma",
+       "ref": "natürliches vanillearoma",
+       "entries": [
+        "flavouring",
+        "natural flavouring"
+       ]
+      },
+      {
+       "en": "cane sugar",
+       "base": "rohrzucker",
+       "after": "zucker",
+       "ref": "rohrzucker",
+       "entries": [
+        "sugar"
+       ]
+      },
+      {
+       "en": "baker s yeast",
+       "base": "backhefe",
+       "after": "hefe",
+       "ref": "backhefe",
+       "entries": [
+        "yeast"
+       ]
+      },
+      {
+       "en": "skimmed milk",
+       "base": "magermilch",
+       "after": "magermilchpulver",
+       "ref": "magermilch",
+       "entries": [
+        "milk"
+       ]
+      },
+      {
+       "en": "natural garlic aroma",
+       "base": "natürliches knoblaucharoma",
+       "after": "natürliches aroma vom knoblauch",
+       "ref": "natürliches knoblaucharoma",
+       "entries": [
+        "garlic"
+       ]
+      },
+      {
+       "en": "sugar beet syrup",
+       "base": "rübensirup",
+       "after": "zucker",
+       "ref": "rübensirup",
+       "entries": [
+        "sugar"
+       ]
+      },
+      {
+       "en": "cane sugar",
+       "base": "rohrzucker",
+       "after": "zucker",
+       "ref": "rohrzucker",
+       "entries": [
+        "sugar"
+       ]
+      },
+      {
+       "en": "natural vanilla flavouring",
+       "base": "natürliches vanillearoma",
+       "after": "natürliches vanille-aroma",
+       "ref": "natürliches vanillearoma",
+       "entries": [
+        "flavouring"
+       ]
+      },
+      {
+       "en": "natural vanilla flavouring",
+       "base": "natürliches vanillearoma",
+       "after": "natürliches vanille-aroma",
+       "ref": "natürliches vanillearoma",
+       "entries": [
+        "flavouring"
+       ]
+      }
+     ]
+    },
+    "base2": {
+     "total": {
+      "products": 135,
+      "products_changed": 8,
+      "items": 1678,
+      "ref_base": 1282,
+      "ref_after": 1279,
+      "worse": 4,
+      "worse_no_entry": 1,
+      "other": 3,
+      "other_no_entry": 2,
+      "better": 1,
+      "better_no_entry": 1
+     },
+     "rows": [
+      {
+       "en": "sugar",
+       "de": "Zucker",
+       "occ": 98,
+       "base_ok": 98,
+       "after_ok": 98,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 26,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "salt",
+       "de": "Salz",
+       "occ": 66,
+       "base_ok": 66,
+       "after_ok": 66,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 33,
+       "improved_inside": 0,
+       "worsened_inside": 1,
+       "decision": "remove"
+      },
+      {
+       "en": "water",
+       "de": "Wasser",
+       "occ": 62,
+       "base_ok": 62,
+       "after_ok": 62,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 4,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "wheat flour",
+       "de": "Weizenmehl",
+       "occ": 30,
+       "base_ok": 27,
+       "after_ok": 27,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 3,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "emulsifier",
+       "de": "Emulgator",
+       "occ": 26,
+       "base_ok": 26,
+       "after_ok": 26,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "cocoa butter",
+       "de": "Kakaobutter",
+       "occ": 23,
+       "base_ok": 23,
+       "after_ok": 23,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "rapeseed oil",
+       "de": "Rapsöl",
+       "occ": 21,
+       "base_ok": 21,
+       "after_ok": 21,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "spices",
+       "de": "Gewürze",
+       "occ": 19,
+       "base_ok": 19,
+       "after_ok": 19,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "cocoa mass",
+       "de": "Kakaomasse",
+       "occ": 18,
+       "base_ok": 18,
+       "after_ok": 18,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "sunflower oil",
+       "de": "Sonnenblumenöl",
+       "occ": 15,
+       "base_ok": 15,
+       "after_ok": 15,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 2,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "whole milk powder",
+       "de": "Vollmilchpulver",
+       "occ": 15,
+       "base_ok": 15,
+       "after_ok": 15,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "lecithins",
+       "de": "Lecithine",
+       "occ": 15,
+       "base_ok": 15,
+       "after_ok": 15,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 5,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "sea salt",
+       "de": "Meersalz",
+       "occ": 15,
+       "base_ok": 15,
+       "after_ok": 15,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "modified starch",
+       "de": "modifizierte Stärke",
+       "occ": 14,
+       "base_ok": 14,
+       "after_ok": 14,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "table salt",
+       "de": "Speisesalz",
+       "occ": 13,
+       "base_ok": 13,
+       "after_ok": 13,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "onions",
+       "de": "Zwiebeln",
+       "occ": 13,
+       "base_ok": 13,
+       "after_ok": 13,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 4,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "glucose syrup",
+       "de": "Glukosesirup",
+       "occ": 12,
+       "base_ok": 12,
+       "after_ok": 12,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "milk",
+       "de": "Milch",
+       "occ": 12,
+       "base_ok": 12,
+       "after_ok": 12,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 58,
+       "improved_inside": 0,
+       "worsened_inside": 2,
+       "decision": "remove"
+      },
+      {
+       "en": "yeast",
+       "de": "Hefe",
+       "occ": 12,
+       "base_ok": 12,
+       "after_ok": 12,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 9,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "garlic",
+       "de": "Knoblauch",
+       "occ": 12,
+       "base_ok": 12,
+       "after_ok": 12,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 12,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "acidifier",
+       "de": "Säuerungsmittel",
+       "occ": 11,
+       "base_ok": 11,
+       "after_ok": 11,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 6,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "skimmed milk powder",
+       "de": "Magermilchpulver",
+       "occ": 11,
+       "base_ok": 11,
+       "after_ok": 11,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "starch",
+       "de": "Stärke",
+       "occ": 11,
+       "base_ok": 11,
+       "after_ok": 11,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 36,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "natural flavor",
+       "de": "natürliches Aroma",
+       "occ": 9,
+       "base_ok": 9,
+       "after_ok": 9,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "thickener",
+       "de": "Verdickungsmittel",
+       "occ": 8,
+       "base_ok": 8,
+       "after_ok": 8,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 3,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "flavouring",
+       "de": "Aroma",
+       "occ": 8,
+       "base_ok": 4,
+       "after_ok": 4,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 17,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "glucose-fructose syrup",
+       "de": "Glukose-Fruktose-Sirup",
+       "occ": 7,
+       "base_ok": 7,
+       "after_ok": 7,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "acidity regulator",
+       "de": "Säureregulator",
+       "occ": 7,
+       "base_ok": 7,
+       "after_ok": 7,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 3,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "guar gum",
+       "de": "Guarkernmehl",
+       "occ": 7,
+       "base_ok": 7,
+       "after_ok": 7,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "soy",
+       "de": "Soja",
+       "occ": 6,
+       "base_ok": 6,
+       "after_ok": 6,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 8,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "natural flavouring",
+       "de": "natürliches Aroma",
+       "occ": 6,
+       "base_ok": 4,
+       "after_ok": 4,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 2,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "palm oil",
+       "de": "Palmöl",
+       "occ": 5,
+       "base_ok": 5,
+       "after_ok": 5,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "antioxidant",
+       "de": "Antioxidationsmittel",
+       "occ": 3,
+       "base_ok": 3,
+       "after_ok": 3,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 2,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "ascorbic acid",
+       "de": "Ascorbinsäure",
+       "occ": 3,
+       "base_ok": 3,
+       "after_ok": 3,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "hazelnuts",
+       "de": "Haselnüsse",
+       "occ": 3,
+       "base_ok": 3,
+       "after_ok": 3,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "raising agents",
+       "de": "Backtriebmittel",
+       "occ": 3,
+       "base_ok": 3,
+       "after_ok": 3,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "gelling agent",
+       "de": "Geliermittel",
+       "occ": 3,
+       "base_ok": 3,
+       "after_ok": 3,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 2,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "cooking salt",
+       "de": "Kochsalz",
+       "occ": 2,
+       "base_ok": 1,
+       "after_ok": 2,
+       "improved_exact": 0,
+       "worsened_exact": 1,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "remove"
+      },
+      {
+       "en": "flavourings",
+       "de": "Aromen",
+       "occ": 1,
+       "base_ok": 1,
+       "after_ok": 1,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "emulsifier lecithins",
+       "de": "Emulgator Lecithine",
+       "occ": 0,
+       "base_ok": 0,
+       "after_ok": 0,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no data"
+      }
+     ],
+     "decisions": {
+      "no effect": 36,
+      "remove": 3,
+      "no data": 1
+     },
+     "worse_examples": [
+      {
+       "en": "brandy vinegar",
+       "base": "branntweinessig",
+       "after": "brandyessig",
+       "ref": "branntweinessig",
+       "entries": []
+      },
+      {
+       "en": "milk protein",
+       "base": "milcheiweiss",
+       "after": "milchprotein",
+       "ref": "milcheiweiss",
+       "entries": [
+        "milk"
+       ]
+      },
+      {
+       "en": "cooking salt",
+       "base": "speisesalz",
+       "after": "kochsalz",
+       "ref": "speisesalz",
+       "entries": [
+        "salt",
+        "cooking salt"
+       ]
+      },
+      {
+       "en": "skimmed milk",
+       "base": "magermilch",
+       "after": "magermilchpulver",
+       "ref": "magermilch",
+       "entries": [
+        "milk"
+       ]
+      }
+     ]
+    },
+    "base3": {
+     "total": {
+      "products": 135,
+      "products_changed": 7,
+      "items": 1678,
+      "ref_base": 1282,
+      "ref_after": 1282,
+      "other": 5,
+      "other_no_entry": 5,
+      "worse": 2,
+      "worse_no_entry": 2,
+      "better": 2,
+      "better_no_entry": 2
+     },
+     "rows": [
+      {
+       "en": "sugar",
+       "de": "Zucker",
+       "occ": 98,
+       "base_ok": 98,
+       "after_ok": 98,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 26,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "salt",
+       "de": "Salz",
+       "occ": 66,
+       "base_ok": 66,
+       "after_ok": 66,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 33,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "water",
+       "de": "Wasser",
+       "occ": 62,
+       "base_ok": 62,
+       "after_ok": 62,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 4,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "wheat flour",
+       "de": "Weizenmehl",
+       "occ": 30,
+       "base_ok": 27,
+       "after_ok": 27,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 3,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "emulsifier",
+       "de": "Emulgator",
+       "occ": 26,
+       "base_ok": 26,
+       "after_ok": 26,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "cocoa butter",
+       "de": "Kakaobutter",
+       "occ": 23,
+       "base_ok": 23,
+       "after_ok": 23,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "rapeseed oil",
+       "de": "Rapsöl",
+       "occ": 21,
+       "base_ok": 21,
+       "after_ok": 21,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "spices",
+       "de": "Gewürze",
+       "occ": 19,
+       "base_ok": 19,
+       "after_ok": 19,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "cocoa mass",
+       "de": "Kakaomasse",
+       "occ": 18,
+       "base_ok": 18,
+       "after_ok": 18,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "sunflower oil",
+       "de": "Sonnenblumenöl",
+       "occ": 15,
+       "base_ok": 15,
+       "after_ok": 15,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 2,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "whole milk powder",
+       "de": "Vollmilchpulver",
+       "occ": 15,
+       "base_ok": 15,
+       "after_ok": 15,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "lecithins",
+       "de": "Lecithine",
+       "occ": 15,
+       "base_ok": 15,
+       "after_ok": 15,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 5,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "sea salt",
+       "de": "Meersalz",
+       "occ": 15,
+       "base_ok": 15,
+       "after_ok": 15,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "modified starch",
+       "de": "modifizierte Stärke",
+       "occ": 14,
+       "base_ok": 14,
+       "after_ok": 14,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "table salt",
+       "de": "Speisesalz",
+       "occ": 13,
+       "base_ok": 13,
+       "after_ok": 13,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "onions",
+       "de": "Zwiebeln",
+       "occ": 13,
+       "base_ok": 13,
+       "after_ok": 13,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 4,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "glucose syrup",
+       "de": "Glukosesirup",
+       "occ": 12,
+       "base_ok": 12,
+       "after_ok": 12,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "milk",
+       "de": "Milch",
+       "occ": 12,
+       "base_ok": 12,
+       "after_ok": 12,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 58,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "yeast",
+       "de": "Hefe",
+       "occ": 12,
+       "base_ok": 12,
+       "after_ok": 12,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 9,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "garlic",
+       "de": "Knoblauch",
+       "occ": 12,
+       "base_ok": 12,
+       "after_ok": 12,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 12,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "acidifier",
+       "de": "Säuerungsmittel",
+       "occ": 11,
+       "base_ok": 11,
+       "after_ok": 11,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 6,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "skimmed milk powder",
+       "de": "Magermilchpulver",
+       "occ": 11,
+       "base_ok": 11,
+       "after_ok": 11,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "starch",
+       "de": "Stärke",
+       "occ": 11,
+       "base_ok": 11,
+       "after_ok": 11,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 36,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "natural flavor",
+       "de": "natürliches Aroma",
+       "occ": 9,
+       "base_ok": 9,
+       "after_ok": 9,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "thickener",
+       "de": "Verdickungsmittel",
+       "occ": 8,
+       "base_ok": 8,
+       "after_ok": 8,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 3,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "flavouring",
+       "de": "Aroma",
+       "occ": 8,
+       "base_ok": 4,
+       "after_ok": 4,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 17,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "glucose-fructose syrup",
+       "de": "Glukose-Fruktose-Sirup",
+       "occ": 7,
+       "base_ok": 7,
+       "after_ok": 7,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "acidity regulator",
+       "de": "Säureregulator",
+       "occ": 7,
+       "base_ok": 7,
+       "after_ok": 7,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 3,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "guar gum",
+       "de": "Guarkernmehl",
+       "occ": 7,
+       "base_ok": 7,
+       "after_ok": 7,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "soy",
+       "de": "Soja",
+       "occ": 6,
+       "base_ok": 6,
+       "after_ok": 6,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 8,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "natural flavouring",
+       "de": "natürliches Aroma",
+       "occ": 6,
+       "base_ok": 4,
+       "after_ok": 4,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 2,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "palm oil",
+       "de": "Palmöl",
+       "occ": 5,
+       "base_ok": 5,
+       "after_ok": 5,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "antioxidant",
+       "de": "Antioxidationsmittel",
+       "occ": 3,
+       "base_ok": 3,
+       "after_ok": 3,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 2,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "ascorbic acid",
+       "de": "Ascorbinsäure",
+       "occ": 3,
+       "base_ok": 3,
+       "after_ok": 3,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "hazelnuts",
+       "de": "Haselnüsse",
+       "occ": 3,
+       "base_ok": 3,
+       "after_ok": 3,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "raising agents",
+       "de": "Backtriebmittel",
+       "occ": 3,
+       "base_ok": 3,
+       "after_ok": 3,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "gelling agent",
+       "de": "Geliermittel",
+       "occ": 3,
+       "base_ok": 3,
+       "after_ok": 3,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 2,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "cooking salt",
+       "de": "Kochsalz",
+       "occ": 2,
+       "base_ok": 1,
+       "after_ok": 1,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "flavourings",
+       "de": "Aromen",
+       "occ": 1,
+       "base_ok": 1,
+       "after_ok": 1,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 1,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no effect"
+      },
+      {
+       "en": "emulsifier lecithins",
+       "de": "Emulgator Lecithine",
+       "occ": 0,
+       "base_ok": 0,
+       "after_ok": 0,
+       "improved_exact": 0,
+       "worsened_exact": 0,
+       "occ_inside": 0,
+       "improved_inside": 0,
+       "worsened_inside": 0,
+       "decision": "no data"
+      }
+     ],
+     "decisions": {
+      "no effect": 39,
+      "no data": 1
+     },
+     "worse_examples": [
+      {
+       "en": "šahne",
+       "base": "sahne",
+       "after": "šahne",
+       "ref": "sahne",
+       "entries": []
+      },
+      {
+       "en": "potassium iodide",
+       "base": "kaliumjodid",
+       "after": "kaliumiodid",
+       "ref": "kaliumjodid",
+       "entries": []
+      }
+     ]
+    }
+   }
+  }
+ }
+}
