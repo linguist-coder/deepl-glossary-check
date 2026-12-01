@@ -1,5 +1,7 @@
 # DeepL Glossary Check
 
+Written guide: [How to Choose Terms for a DeepL Glossary](https://www.linguist-coder.com/2026/12/how-to-choose-terms-deepl-glossary.html) · Video: [Which Terms Belong in a DeepL Glossary? I Tested Two Lists](https://youtu.be/pD3gmGsE0GE)
+
 Python scripts that build two DeepL glossaries from aligned English and German text and measure what each one changes. One glossary holds the most frequent terms. The other holds terms whose usual translation DeepL often did not produce, with terms that clash with longer phrases left out. Each test set is translated without a glossary three times and with each glossary twice, so you can compare a glossary's effect with the run-to-run variation of DeepL itself.
 
 ## Requirements
@@ -46,6 +48,14 @@ Change in matching ingredients against the first run without a glossary:
 | `glossary_freq` (40 terms), two runs | −12, −16 | −16, −21 |
 
 The reference is the German ingredient text entered by Open Food Facts volunteers. A match means agreement with that text, not a correct translation.
+
+## One-sentence example
+
+`tools/inside_demo.py` translates one ingredient list without a glossary and with a five-entry glossary (water, yeast, starch, sugar, salt), then deletes the glossary. It is the opening example in the video. On 1 December 2026 (DeepL API Free), "drinking water" came back as "Trinkwasser" without the glossary and "Wasser" with it.
+
+```bash
+python tools/inside_demo.py
+```
 
 ## Your own data
 
